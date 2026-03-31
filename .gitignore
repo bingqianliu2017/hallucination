@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+output/career_plans/*.docx
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo

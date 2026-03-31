@@ -1,0 +1,6 @@
+# 本地/开发环境：默认挂载的 Skills（与 OpenClaw config.development.yaml 中 skills.default 类似）
+# 实际条目仍以 app/skill_docs/*.md 为准；此处用于在 system 提示中强调「默认可用技能」。
+
+skills:
+  default:
+    - career-planning
